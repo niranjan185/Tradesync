@@ -22,9 +22,9 @@ createRoot(document.getElementById('root')).render(
     <Route path="/" element={<Homepage/>}></Route>
     <Route path="/signup" element={<Signup/>}></Route>
     <Route path="/about" element={<AboutPage/>}></Route>
-    <Route path="/product" element={<productPage/>}></Route>
+    <Route path="/product" element={<ProductPage/>}></Route>
     <Route path="/pricing" element={<PricingPage/>}></Route>
-    <Route path="/support" element={<support/>}></Route>
+    <Route path="/support" element={<SupportPage/>}></Route>
      <Route path="*" element={<Notfound/>}></Route>
   </Routes>
   </BrowserRouter>
